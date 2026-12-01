@@ -20,8 +20,6 @@ a {
     text-decoration: none;
 }
 
-/* HERO */
-
 .hero {
     height: 100vh;
     min-height: 650px;
@@ -30,8 +28,8 @@ a {
 
     background:
         linear-gradient(
-            rgba(20, 12, 24, 0.40),
-            rgba(10, 8, 13, 0.65)
+            rgba(20, 12, 24, .38),
+            rgba(10, 8, 13, .72)
         ),
         url("images/cherry-grove.jpg");
 
@@ -39,12 +37,10 @@ a {
     background-position: center;
 }
 
-/* NAVIGATION */
-
 header {
     width: 90%;
-    max-width: 1150px;
-    height: 75px;
+    max-width: 1200px;
+    height: 80px;
     margin: auto;
 
     display: flex;
@@ -58,8 +54,7 @@ header {
 .logo {
     display: flex;
     align-items: center;
-    gap: 9px;
-
+    gap: 10px;
     font-weight: 900;
     font-size: 15px;
     letter-spacing: 1px;
@@ -67,20 +62,21 @@ header {
 
 .logo-icon {
     color: #ff9bc9;
-    font-size: 29px;
+    font-size: 30px;
     font-weight: 900;
     font-style: italic;
 }
 
 nav {
     display: flex;
-    gap: 27px;
+    gap: 28px;
 }
 
 nav a {
     font-size: 10px;
     font-weight: 700;
     color: #eee;
+    transition: .2s;
 }
 
 nav a:hover {
@@ -89,14 +85,13 @@ nav a:hover {
 
 .nav-buttons {
     display: flex;
-    align-items: center;
-    gap: 9px;
+    gap: 10px;
 }
 
 .nav-button,
 .dashboard {
-    padding: 11px 15px;
-    border-radius: 10px;
+    padding: 11px 16px;
+    border-radius: 9px;
     font-size: 9px;
     font-weight: 800;
     background: #ffffff19;
@@ -110,9 +105,12 @@ nav a:hover {
 
 .menu {
     display: none;
+    color: white;
+    background: #ffffff20;
+    border: 1px solid #ffffff40;
+    padding: 10px;
+    border-radius: 8px;
 }
-
-/* HERO CONTENT */
 
 .hero-content {
     position: absolute;
@@ -128,29 +126,47 @@ nav a:hover {
     font-size: 125px;
     font-weight: 900;
     font-style: italic;
-    line-height: 1;
     color: #ffb0d1;
-    text-shadow: 0 5px 35px #0006;
-    margin-bottom: 15px;
-}
-
-.hero h1 {
-    font-family: "Barlow Condensed";
-    font-size: clamp(40px, 5vw, 68px);
-    font-weight: 900;
     line-height: 1;
+    text-shadow: 0 5px 35px #0008;
 }
 
-.hero h1 span {
+.tag {
+    display: inline-block;
+    margin: 15px 0;
+    padding: 8px 15px;
+    border: 1px solid #ff9bc955;
+    border-radius: 30px;
+    color: #ffc0dc;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero h1,
+.section h2,
+.showcase h2,
+.community h2,
+.download h2 {
+    font-family: "Barlow Condensed";
+    font-weight: 900;
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: .95;
+}
+
+.hero h1 span,
+.section h2 span,
+.showcase h2 span,
+.community h2 span,
+.download h2 span {
     color: #ff83b7;
 }
 
-.hero p {
+.hero-content p {
     color: #f5eaf0;
     font-family: Georgia, serif;
-    font-size: 15px;
+    font-size: 14px;
     line-height: 1.8;
-    margin: 20px 0 24px;
+    margin: 22px 0;
     text-shadow: 0 2px 8px #000;
 }
 
@@ -162,11 +178,10 @@ nav a:hover {
 
 .button {
     display: inline-block;
-    padding: 15px 23px;
-    border-radius: 12px;
+    padding: 15px 24px;
+    border-radius: 10px;
     font-size: 10px;
     font-weight: 900;
-    letter-spacing: .5px;
     transition: .2s;
 }
 
@@ -183,23 +198,18 @@ nav a:hover {
 .dark {
     background: #17131bbd;
     border: 1px solid #ffffff35;
-    color: white;
 }
-
-/* SCROLL */
 
 .scroll {
     position: absolute;
     bottom: 28px;
     left: 50%;
     transform: translateX(-50%);
-
     display: flex;
     align-items: center;
     gap: 12px;
-
     font-size: 8px;
-    letter-spacing: 1.5px;
+    letter-spacing: 2px;
     white-space: nowrap;
 }
 
@@ -210,14 +220,14 @@ nav a:hover {
     border-radius: 12px;
 }
 
-/* SECTIONS */
-
 .section {
-    padding: 100px max(25px, calc((100% - 1050px) / 2));
+    padding: 100px max(25px, calc((100% - 1100px) / 2));
     background: #100e13;
 }
 
 .section small,
+.showcase small,
+.community small,
 .download small {
     color: #ff9dc6;
     letter-spacing: 2px;
@@ -225,16 +235,20 @@ nav a:hover {
 }
 
 .section h2,
+.showcase h2,
+.community h2,
 .download h2 {
-    font-family: "Barlow Condensed";
-    font-size: 60px;
-    line-height: 1;
     margin: 25px 0;
 }
 
-.section h2 span,
-.download h2 span {
-    color: #f58bb9;
+.description,
+.section p,
+.showcase p,
+.community p,
+.download p {
+    color: #aaa1ad;
+    font-size: 12px;
+    line-height: 1.8;
 }
 
 .cards {
@@ -245,38 +259,157 @@ nav a:hover {
 }
 
 .cards article {
-    padding: 30px;
+    padding: 28px;
     background: #1b1720;
     border: 1px solid #ffffff15;
-    border-radius: 10px;
-    min-height: 160px;
+    border-radius: 12px;
+    transition: .2s;
+}
+
+.cards article:hover {
+    border-color: #ff83b755;
+    transform: translateY(-5px);
+}
+
+.card-icon {
+    font-size: 25px;
+    color: #ff9dc6;
+    margin-bottom: 20px;
 }
 
 .cards h3 {
     color: #ff9dc6;
-    margin-bottom: 15px;
+    margin-bottom: 12px;
+    font-size: 14px;
 }
 
-.cards p,
-.section p,
-.download p {
-    color: #aaa1ad;
-    font-size: 12px;
-    line-height: 1.8;
+.showcase {
+    padding: 100px max(25px, calc((100% - 1100px) / 2));
+    background: #1b1520;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.gui {
+    background: #100e15;
+    border: 1px solid #ff83b755;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 60px #0008;
+}
+
+.gui-header {
+    padding: 17px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 1px solid #ffffff15;
+    font-size: 11px;
+}
+
+.gui-logo {
+    color: #ff83b7;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.gui-version {
+    margin-left: auto;
+    color: #888;
+    font-size: 8px;
+}
+
+.gui-body {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    min-height: 220px;
+}
+
+.gui-sidebar {
+    padding: 15px 8px;
+    background: #17131c;
+}
+
+.gui-sidebar div {
+    padding: 12px;
+    margin-bottom: 5px;
+    font-size: 10px;
+    color: #aaa;
+}
+
+.gui-sidebar .active {
+    background: #ff83b722;
+    color: #ff9dc6;
+    border-radius: 6px;
+}
+
+.gui-modules {
+    padding: 15px;
+}
+
+.module {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 10px;
+    margin-bottom: 8px;
+    background: #211b27;
+    border-radius: 6px;
+    font-size: 10px;
+}
+
+.toggle {
+    width: 27px;
+    height: 14px;
+    background: #444;
+    border-radius: 20px;
+}
+
+.toggle.on {
+    background: #ff83b7;
 }
 
 .setup {
+    background: #120f16;
+}
+
+.steps {
+    margin-top: 35px;
+    display: grid;
+    gap: 12px;
+}
+
+.steps div {
+    padding: 20px;
+    background: #1c1721;
+    border: 1px solid #ffffff12;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 12px;
+}
+
+.steps b {
+    color: #ff83b7;
+    font-size: 20px;
+}
+
+.community {
+    padding: 100px 20px;
+    text-align: center;
     background: #211823;
+}
+
+.community p {
+    margin-bottom: 25px;
 }
 
 .download {
     text-align: center;
     padding: 100px 20px;
     background: linear-gradient(120deg, #291b29, #15111a);
-}
-
-.download h2 {
-    font-size: 65px;
 }
 
 .disabled {
@@ -299,7 +432,7 @@ nav a:hover {
 }
 
 footer {
-    padding: 25px 5%;
+    padding: 28px 5%;
     background: #09080c;
     display: flex;
     justify-content: space-between;
@@ -313,8 +446,6 @@ footer>a:last-child {
     font-size: 9px;
 }
 
-/* MOBILE */
-
 @media(max-width: 750px) {
     header {
         width: 92%;
@@ -322,11 +453,6 @@ footer>a:last-child {
 
     .menu {
         display: block;
-        background: #ffffff20;
-        border: 1px solid #ffffff40;
-        color: white;
-        padding: 9px;
-        border-radius: 7px;
     }
 
     nav,
@@ -338,7 +464,7 @@ footer>a:last-child {
         display: flex;
         flex-direction: column;
         position: absolute;
-        top: 65px;
+        top: 70px;
         left: 0;
         right: 0;
         padding: 22px;
@@ -352,10 +478,6 @@ footer>a:last-child {
 
     .big-logo {
         font-size: 90px;
-    }
-
-    .hero p {
-        font-size: 12px;
     }
 
     .buttons {
@@ -372,7 +494,14 @@ footer>a:last-child {
         grid-template-columns: 1fr;
     }
 
-    .section h2 {
+    .showcase {
+        grid-template-columns: 1fr;
+    }
+
+    .section h2,
+    .showcase h2,
+    .community h2,
+    .download h2 {
         font-size: 48px;
     }
 
