@@ -1,13 +1,19 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clone Client</title>
+
+    <title>Clone Client | Minecraft Client</title>
+
+    <!-- CLONE CLIENT ICON -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230d0b12'/%3E%3Ctext x='50' y='76' font-size='78' font-weight='900' font-style='italic' text-anchor='middle' fill='%23ff83b7' font-family='Arial'%3EC%3C/text%3E%3C/svg%3E">
+
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
 <div class="hero" id="home">
@@ -20,15 +26,14 @@
 
         <nav id="nav">
             <a href="#features">FEATURES</a>
-            <a href="#reviews">REVIEWS</a>
+            <a href="#showcase">SHOWCASE</a>
             <a href="#setup">SETUP</a>
             <a href="#faq">FAQ</a>
         </nav>
 
         <div class="nav-buttons">
-            <a href="#" class="nav-button">◎ EN</a>
-            <a href="DISCORD-LINK" class="nav-button">◉ DISCORD</a>
-            <a href="#download" class="dashboard">DASHBOARD</a>
+            <a href="DISCORD-LINK" class="nav-button">DISCORD</a>
+            <a href="#download" class="dashboard">DOWNLOAD</a>
         </div>
 
         <button class="menu" onclick="toggleMenu()">☰</button>
@@ -37,14 +42,16 @@
     <main class="hero-content">
         <div class="big-logo">C</div>
 
+        <div class="tag">THE NEXT GENERATION CLIENT</div>
+
         <h1>
             EVERYTHING YOU NEED<br>
             <span>ON DONUTSMP.</span>
         </h1>
 
         <p>
-            Combat, visuals and the tools you use on DonutSMP.
-            All together<br> in Clone Client.
+            Your Minecraft experience. Your settings. Your client.<br>
+            Welcome to Clone Client.
         </p>
 
         <div class="buttons">
@@ -53,56 +60,146 @@
             </a>
 
             <a href="DISCORD-LINK" class="button dark">
-                ◉ JOIN DISCORD
+                JOIN DISCORD
             </a>
         </div>
     </main>
 
     <a href="#features" class="scroll">
         <span class="mouse"></span>
-        SCROLL TO EXPLORE CLONE CLIENT
+        SCROLL TO EXPLORE
     </a>
 
 </div>
 
 <section class="section" id="features">
     <small>01 / FEATURES</small>
-    <h2>EVERYTHING IN<br><span>ONE CLIENT.</span></h2>
+    <h2>BUILT FOR<br><span>YOUR GAME.</span></h2>
+
+    <p class="description">
+        Explore the different categories available in Clone Client.
+    </p>
 
     <div class="cards">
         <article>
+            <div class="card-icon">⚔</div>
             <h3>COMBAT</h3>
             <p>Combat-related modules and settings.</p>
         </article>
 
         <article>
-            <h3>VISUALS</h3>
-            <p>Customize your Minecraft visuals.</p>
+            <div class="card-icon">◈</div>
+            <h3>RENDER</h3>
+            <p>Visual customization and rendering options.</p>
         </article>
 
         <article>
+            <div class="card-icon">➤</div>
             <h3>MOVEMENT</h3>
             <p>Movement-related client modules.</p>
+        </article>
+
+        <article>
+            <div class="card-icon">♙</div>
+            <h3>PLAYER</h3>
+            <p>Player settings and useful tools.</p>
+        </article>
+
+        <article>
+            <div class="card-icon">⚙</div>
+            <h3>MISC</h3>
+            <p>Additional client options.</p>
+        </article>
+
+        <article>
+            <div class="card-icon">✦</div>
+            <h3>CONFIG</h3>
+            <p>Customize your client configuration.</p>
         </article>
     </div>
 </section>
 
-<section class="section" id="reviews">
-    <small>03 / COMMUNITY</small>
+<section class="showcase" id="showcase">
+    <div class="showcase-content">
+        <small>02 / SHOWCASE</small>
+        <h2>MEET THE<br><span>CLONE GUI.</span></h2>
+        <p>
+            A clean and customizable interface
+            designed around your preferences.
+        </p>
+    </div>
+
+    <div class="gui">
+        <div class="gui-header">
+            <span class="gui-logo">C</span>
+            <b>CLONE CLIENT</b>
+            <span class="gui-version">CLIENT MENU</span>
+        </div>
+
+        <div class="gui-body">
+            <div class="gui-sidebar">
+                <div class="active">Combat</div>
+                <div>Movement</div>
+                <div>Render</div>
+                <div>Player</div>
+                <div>Misc</div>
+            </div>
+
+            <div class="gui-modules">
+                <div class="module">
+                    <span>Example Module 01</span>
+                    <span class="toggle"></span>
+                </div>
+                <div class="module">
+                    <span>Example Module 02</span>
+                    <span class="toggle"></span>
+                </div>
+                <div class="module">
+                    <span>Example Module 03</span>
+                    <span class="toggle on"></span>
+                </div>
+                <div class="module">
+                    <span>Example Module 04</span>
+                    <span class="toggle"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section setup" id="setup">
+    <small>03 / SETUP</small>
+    <h2>GET STARTED<br><span>WITH CLONE.</span></h2>
+
+    <div class="steps">
+        <div><b>01</b><span>Download Clone Client</span></div>
+        <div><b>02</b><span>Follow the installation guide</span></div>
+        <div><b>03</b><span>Launch Minecraft</span></div>
+    </div>
+</section>
+
+<section class="community">
+    <small>04 / COMMUNITY</small>
     <h2>JOIN THE<br><span>COMMUNITY.</span></h2>
+    <p>Stay up to date with Clone Client news.</p>
     <a href="DISCORD-LINK" class="button pink">JOIN DISCORD →</a>
 </section>
 
 <section class="download" id="download">
-    <small>04 / DOWNLOAD</small>
+    <small>05 / DOWNLOAD</small>
     <h2>GET CLONE<br><span>CLIENT.</span></h2>
-    <p>Official download coming soon.</p>
+    <p>The official download will be available here.</p>
     <a href="#" class="button pink disabled">COMING SOON</a>
 </section>
 
 <section class="section faq" id="faq">
-    <small>05 / FAQ</small>
+    <small>06 / FAQ</small>
     <h2>FREQUENTLY<br><span>ASKED.</span></h2>
+
+    <details>
+        <summary>What is Clone Client?</summary>
+        <p>Clone Client is a Minecraft client project.</p>
+    </details>
 
     <details>
         <summary>Which Minecraft versions are supported?</summary>
@@ -111,16 +208,27 @@
 
     <details>
         <summary>Where can I download Clone Client?</summary>
-        <p>The official download link will be added here.</p>
+        <p>The official download link will be published here.</p>
+    </details>
+
+    <details>
+        <summary>Where can I get support?</summary>
+        <p>Join our Discord community for updates and support.</p>
     </details>
 </section>
 
 <footer>
-    <a class="logo" href="#home">C CLONE CLIENT</a>
+    <a class="logo" href="#home">
+        <span class="logo-icon">C</span>
+        CLONE CLIENT
+    </a>
+
     <span>NOT AN OFFICIAL MOJANG PRODUCT.</span>
+
     <a href="#home">BACK TO TOP ↑</a>
 </footer>
 
 <script src="script.js"></script>
+
 </body>
 </html>
