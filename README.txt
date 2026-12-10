@@ -1,0 +1,1 @@
+CLONE CLIENT WEBSITE — V2\n\nUpload index.html, style.css and script.js to the root of your GitHub Pages repository.\nOpen index.html to preview locally.\n\nEdit script.js and set DOWNLOAD_URL to your public client download URL.\nSet DISCORD_URL to your Discord invite URL.\nThe hero background is drawn with CSS, so no extra image files are required.\n

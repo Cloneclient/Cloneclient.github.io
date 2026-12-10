@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="description" content="Clone Client — everything you need for DonutSMP.">
+  <title>Clone Client — DonutSMP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="sky"></div><div class="sun"></div>
+    <div class="cloud cloud-a"></div><div class="cloud cloud-b"></div>
+    <div class="mountains"></div>
+    <div class="tree-line tree-back"></div>
+    <div class="ground"></div><div class="path"></div>
+    <div class="tree tree-left"><i></i></div><div class="tree tree-right"><i></i></div>
+    <div class="grass grass-a"></div><div class="grass grass-b"></div>
+    <div class="shade"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-symbol">C</span><span>CLONE<span class="brand-muted">CLIENT</span></span></a>
+    <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="navigation">
+      <a href="#features">FEATURES</a><a href="#reviews">REVIEWS</a><a href="#setup">SETUP</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="top-actions">
+      <a class="top-pill" href="#community">◉ COMMUNITY</a>
+      <a class="top-button" href="#download">DASHBOARD</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-logo">C</div>
+        <p class="overline">THE DONUTSMP EXPERIENCE</p>
+        <h1>EVERYTHING YOU NEED<br><span>ON DONUTSMP.</span></h1>
+        <p class="hero-text">Combat, visuals and the tools you use on DonutSMP. All together<br class="desktop"> in Clone Client.</p>
+        <div class="hero-buttons">
+          <a class="button button-main" href="#download">GET CLONE CLIENT <b>→</b></a>
+          <a class="button button-dark" href="#community">◉ &nbsp; JOIN COMMUNITY</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#features"><span class="mouse"></span> SCROLL TO EXPLORE CLONE CLIENT</a>
+      <div class="hero-coordinate">CLONE CLIENT <span>///</span> DONUTSMP</div>
+    </section>
+  </main>
+
+  <section class="content-section" id="features">
+    <div class="section-kicker">01 / FEATURES</div>
+    <h2>YOUR GAME.<br><span>YOUR ADVANTAGE.</span></h2>
+    <p class="section-lead">A focused client experience with a clean interface and customizable tools.</p>
+    <div class="cards">
+      <article class="info-card"><span>01</span><div class="card-icon">◇</div><h3>COMBAT</h3><p>Keep your combat-related settings and options together in one place.</p></article>
+      <article class="info-card"><span>02</span><div class="card-icon">▧</div><h3>VISUALS</h3><p>Customize the way your game looks with a simple, organized interface.</p></article>
+      <article class="info-card"><span>03</span><div class="card-icon">⌘</div><h3>UTILITY</h3><p>Useful client tools designed around your DonutSMP experience.</p></article>
+    </div>
+  </section>
+
+  <section class="download-section" id="download">
+    <div class="section-kicker">02 / DOWNLOAD</div>
+    <h2>READY TO<br><span>GET STARTED?</span></h2>
+    <p>Add your official Clone Client download link in <code>script.js</code> to activate the button.</p>
+    <a class="button button-main disabled" id="downloadLink" href="#" aria-disabled="true">DOWNLOAD CLIENT <b>→</b></a>
+  </section>
+
+  <section class="community-section" id="community">
+    <div><div class="section-kicker">03 / COMMUNITY</div><h2>BUILT FOR<br><span>THE GRIND.</span></h2></div>
+    <a class="button button-dark" href="#" id="discordLink">JOIN THE COMMUNITY ↗</a>
+  </section>
+
+  <section class="faq-section" id="faq">
+    <div class="section-kicker">04 / FAQ</div>
+    <h2>QUESTIONS?</h2>
+    <details><summary>What is Clone Client?</summary><p>Clone Client is a Minecraft client project focused on the DonutSMP community.</p></details>
+    <details><summary>Where can I download it?</summary><p>The download button will become active once you add your release URL in script.js.</p></details>
+    <details><summary>Which Minecraft versions are supported?</summary><p>Add your supported Minecraft versions here when they are confirmed.</p></details>
+  </section>
+
+  <footer><a class="brand" href="#home"><span class="brand-symbol">C</span><span>CLONE<span class="brand-muted">CLIENT</span></span></a><span>UNOFFICIAL COMMUNITY PROJECT · NOT AFFILIATED WITH MOJANG OR DONUTSMP</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
