@@ -1,0 +1,1 @@
+CLONE CLIENT WEBSITE — VERSION 3 (DARK PVP BACKGROUND)\n\nUpload these files to the root of your GitHub Pages repository:\nindex.html, style.css, script.js, arena-background.jpg\n\nThe hero section now uses the included dark Minecraft PvP arena image.\nSet DOWNLOAD_URL and DISCORD_URL in script.js to activate the links.\n
